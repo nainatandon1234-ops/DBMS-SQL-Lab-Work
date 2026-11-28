@@ -140,8 +140,7 @@ After completing these practical assignments, I aim to:
 
 ## 👩‍💻 Author
 
-**Niharika Tondon**
-
+- **Name:** Niharika Tandon
 - 🎓 **Degree:** B.Tech – Computer Science Engineering
 - 🏛️ **University:** Invertis University, Bareilly
 - 📚 **Course:** DBMS & SQL Lab
